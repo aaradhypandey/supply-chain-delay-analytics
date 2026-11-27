@@ -158,7 +158,3 @@ The tests cover validation failures, delivery calculations, KPI definitions, ris
 └── requirements-dev.txt
 ```
 
-## Interview discussion guide
-
-Be prepared to explain the KPI definitions, why the risk rules avoid target leakage, how validation prevents bad data from reaching the dashboard, why the database has indexes, and what would change for millions of records. The most useful extension is to replace the synthetic source with a versioned public dataset and compare a baseline classifier against the transparent rules.
-
