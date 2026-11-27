@@ -33,7 +33,8 @@ flowchart LR
 - Validation for schema, uniqueness, dates, numeric types, and business rules
 - Reusable delivery, revenue, gross-margin, and risk transformations
 - Indexed SQLite analytics table and a regional-performance SQL view
-- Interactive filters and Plotly visualizations in Streamlit
+- Three-page Streamlit application with Executive Overview, Performance Analysis, and Risk Monitor
+- Interactive filters, date ranges, Plotly visualizations, and downloadable risk queues
 - Transparent order-risk rules using only information available at order time
 - Automated unit and integration tests
 - CI workflow for linting, tests, and a complete pipeline smoke test
@@ -139,12 +140,17 @@ The tests cover validation failures, delivery calculations, KPI definitions, ris
 ├── .github/workflows/quality.yml
 ├── .streamlit/config.toml
 ├── data/sample_orders.csv
+├── pages/
+│   ├── 0_Executive_Overview.py
+│   ├── 1_Performance_Analysis.py
+│   └── 2_Risk_Monitor.py
 ├── src/
 │   ├── config.py
 │   ├── data_generator.py
 │   ├── database.py
 │   ├── metrics.py
 │   ├── pipeline.py
+│   ├── ui.py
 │   └── validation.py
 ├── tests/
 ├── app.py
